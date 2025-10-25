@@ -1,0 +1,34 @@
+[
+  {
+    "id": 1,
+    "name": "Emily Johnson",
+    "role": "Photography Student",
+    "image": "https://images.unsplash.com/photo-1529626455594-4ff0802cfb7e?auto=format&fit=crop&w=800&q=80",
+    "rating": 5,
+    "text": "SkillSwap connected me with an amazing photography instructor. Within two months, I went from complete beginner to confidently shooting professional portraits!"
+  },
+  {
+    "id": 2,
+    "name": "Michael Chen",
+    "role": "Web Development Learner",
+    "image": "https://images.unsplash.com/photo-1607746882042-944635dfe10e?auto=format&fit=crop&w=800&q=80",
+    "rating": 5,
+    "text": "The web development sessions were incredibly practical. I built my first website in just three weeks. The instructor was patient and knowledgeable."
+  },
+  {
+    "id": 3,
+    "name": "Sophia Rahman",
+    "role": "Language Enthusiast",
+    "image": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=800&q=80",
+    "rating": 5,
+    "text": "Learning Spanish through SkillSwap has been a game-changer. The conversational approach made it fun and easy to learn. Highly recommend!"
+  },
+  {
+    "id": 4,
+    "name": "David Wilson",
+    "role": "Yoga Practitioner",
+    "image": "https://images.unsplash.com/photo-1552058544-f2b08422138a?auto=format&fit=crop&w=800&q=80",
+    "rating": 5,
+    "text": "The yoga classes helped me reduce stress and improve my flexibility. The instructor created a welcoming environment for beginners like me."
+  }
+]
